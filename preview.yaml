@@ -1,0 +1,55 @@
+# What tools/preview.py shows (docs/PREVIEW.md).
+tiles:
+  - tile: pane   # first: the plugin's picture (store.png) shows it
+    name: Showcase
+    options: { action_1: script.film, action_2: scene.dinner, icon_2: silverware-fork-knife, action_3: automation.blinds, action_4: script.leave, labels_1: "| | | Leave", action_5: scene.morning, action_6: script.busy, icon_6: music, action_7: scene.night, action_8: scene.long }
+    sizes: [2x2, 2x1]
+  - tile: pane
+    name: Long names
+    options: { action_1: script.wohnzimmer_abendstimmung_mit_musik_1, action_2: script.wohnzimmer_abendstimmung_mit_musik_2, action_3: script.wohnzimmer_abendstimmung_mit_musik_3, action_4: script.wohnzimmer_abendstimmung_mit_musik_4, action_5: script.wohnzimmer_abendstimmung_mit_musik_5, action_6: script.wohnzimmer_abendstimmung_mit_musik_6, action_7: script.wohnzimmer_abendstimmung_mit_musik_7, action_8: script.wohnzimmer_abendstimmung_mit_musik_8 }
+    sizes: [2x2]
+  - tile: pane
+    name: Large icons
+    options: { show_labels: false, action_1: script.film, action_2: scene.dinner, action_3: automation.blinds, action_4: script.leave, action_5: scene.morning, action_6: script.busy, icon_6: music, action_7: scene.night, action_8: scene.long }
+    sizes: [2x2, 2x1]
+  - tile: pane
+    name: Four buttons
+    options: { action_1: script.film, action_2: scene.dinner, action_3: automation.blinds, action_4: script.leave, labels_1: "| | | Leave" }
+    sizes: [1x1, 2x1, 1x2, 2x2]
+  - tile: pane
+    name: Icons only
+    options: { action_1: script.film, show_labels: false, action_2: scene.dinner, icon_2: silverware-fork-knife, action_3: automation.blinds }
+    sizes: [1x1, 2x1]
+  - tile: pane
+    name: Two buttons
+    options: { action_1: script.film, action_4: script.busy, icon_4: music }
+    sizes: [1x1]
+  - tile: pane
+    name: Eight buttons
+    options: { action_1: script.film, action_2: scene.dinner, action_3: automation.blinds, action_4: script.leave, action_5: script.gone, action_6: script.busy, action_7: scene.night, action_8: scene.long }
+    sizes: [1x1, 2x1, 1x2, 2x2]
+  - tile: pane
+    name: Five buttons
+    options: { action_1: script.film, action_2: scene.dinner, action_3: automation.blinds, action_4: script.leave, action_5: scene.night }
+    sizes: [2x2]
+  - tile: pane
+    name: Nothing chosen
+    sizes: [1x1]
+states:
+  scene.morning: { state: "unknown", attributes: { friendly_name: Morning, icon: "mdi:weather-sunny" } }
+  script.film: { state: "off", attributes: { friendly_name: Film, icon: "mdi:movie-open", current: 0 } }
+  script.leave: { state: "off", attributes: { friendly_name: Everybody leaves, icon: "mdi:run", current: 0 } }
+  script.busy: { state: "on", attributes: { friendly_name: Music, current: 1 } }
+  script.gone: { state: "unavailable", attributes: { friendly_name: Gone } }
+  scene.dinner: { state: "2026-12-24T10:00:00+00:00", attributes: { friendly_name: Dinner } }
+  scene.night: { state: "unknown", attributes: { friendly_name: Night, icon: "mdi:weather-night" } }
+  scene.long: { state: "unknown", attributes: { friendly_name: Away, icon: "mdi:airplane" } }
+  automation.blinds: { state: "on", attributes: { friendly_name: Blinds, icon: "mdi:blinds", current: 0 } }
+  script.wohnzimmer_abendstimmung_mit_musik_1: { state: "off", attributes: { friendly_name: Wohnzimmer Abendstimmung mit Musik 1, icon: "mdi:window-shutter-open", current: 0 } }
+  script.wohnzimmer_abendstimmung_mit_musik_2: { state: "off", attributes: { friendly_name: Wohnzimmer Abendstimmung mit Musik 2, icon: "mdi:window-shutter-open", current: 0 } }
+  script.wohnzimmer_abendstimmung_mit_musik_3: { state: "off", attributes: { friendly_name: Wohnzimmer Abendstimmung mit Musik 3, icon: "mdi:window-shutter-open", current: 0 } }
+  script.wohnzimmer_abendstimmung_mit_musik_4: { state: "off", attributes: { friendly_name: Wohnzimmer Abendstimmung mit Musik 4, icon: "mdi:window-shutter-open", current: 0 } }
+  script.wohnzimmer_abendstimmung_mit_musik_5: { state: "off", attributes: { friendly_name: Wohnzimmer Abendstimmung mit Musik 5, icon: "mdi:window-shutter-open", current: 0 } }
+  script.wohnzimmer_abendstimmung_mit_musik_6: { state: "off", attributes: { friendly_name: Wohnzimmer Abendstimmung mit Musik 6, icon: "mdi:window-shutter-open", current: 0 } }
+  script.wohnzimmer_abendstimmung_mit_musik_7: { state: "off", attributes: { friendly_name: Wohnzimmer Abendstimmung mit Musik 7, icon: "mdi:window-shutter-open", current: 0 } }
+  script.wohnzimmer_abendstimmung_mit_musik_8: { state: "off", attributes: { friendly_name: Wohnzimmer Abendstimmung mit Musik 8, icon: "mdi:window-shutter-open", current: 0 } }
